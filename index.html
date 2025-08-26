@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>НейроКлючі - Зроби крок до життя своєї мрії!</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #6a11cb;
+            --secondary: #2575fc;
+            --accent: #ff6b6b;
+            --light: #f8f9fa;
+            --dark: #212529;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            overflow-x: hidden;
+        }
+
+        .gradient-bg {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            border: none;
+            padding: 15px 30px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            border-radius: 50px;
+            transition: all 0.3s ease;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .section-padding {
+            padding: 80px 0;
+        }
+
+        .feature-card {
+            transition: transform 0.3s ease;
+            border-radius: 15px;
+            overflow: hidden;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .testimonial-card {
+            border-radius: 15px;
+            overflow: hidden;
+        }
+
+        .language-switch {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            z-index: 1000;
+        }
+
+        .hero-image {
+            max-width: 100%;
+            height: auto;
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+        }
+
+        .section-title {
+            position: relative;
+            padding-bottom: 20px;
+            margin-bottom: 40px;
+        }
+
+        .section-title:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 4px;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            border-radius: 2px;
+        }
+
+        .author-image {
+            border-radius: 50%;
+            width: 200px;
+            height: 200px;
+            object-fit: cover;
+            border: 5px solid white;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .method-image {
+            border-radius: 20px;
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+        }
+
+        .footer-link {
+            color: #fff;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .footer-link:hover {
+            color: var(--accent);
+        }
+
+        .social-icon {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.1);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 10px;
+            transition: all 0.3s ease;
+        }
+
+        .social-icon:hover {
+            background: rgba(255, 255, 255, 0.2);
+            transform: translateY(-3px);
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Language Switch -->
+    <div class="language-switch">
+        <button class="btn btn-light" onclick="switchLanguage()">
+            <i class="fas fa-language"></i> RU/UA
+        </button>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="gradient-bg text-white py-5">
+        <div class="container py-5">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1 class="display-4 fw-bold mb-4" id="hero-title">Зроби крок до життя своєї мрії!</h1>
+                    <p class="lead mb-4" id="hero-subtitle">Отримай персональний НейроКлюч, щоб розблокувати свій
+                        потенціал і запустити системні зміни</p>
+                    <button class="btn btn-primary btn-lg" id="hero-cta">Розблокувати свій потенціал</button>
+                </div>
+                <div class="col-lg-6 text-center">
+                    <img src="./images/hero-image.png" alt="НейроКлюч"
+                        class="hero-image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem & Solution Section -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 mb-5 mb-lg-0">
+                    <div class="bg-danger bg-opacity-10 p-5 rounded-4 h-100">
+                        <h2 class="text-danger mb-4" id="problem-title">Проблема</h2>
+                        <p class="fs-5" id="problem-text">Відчуваєш, що живеш "на автоматі"? Ти багато робиш, але не
+                            бачиш реальних результатів? Можливо, ти хочеш більше грошей, гармонійних стосунків або
+                            кращого самопочуття, але не знаєш, з чого почати.</p>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="bg-success bg-opacity-10 p-5 rounded-4 h-100">
+                        <h2 class="text-success mb-4" id="solution-title">Рішення</h2>
+                        <p class="fs-5" id="solution-text">Знайомство з НейроКлючами — це твій шанс. Це не магія, а нова
+                            методика, завдяки якій, працюючи зі своїм мозком, ти можеш отримати те життя, яке хочеш. І
+                            зробити перший крок можна прямо зараз.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Author & Method Section -->
+    <section class="section-padding bg-light">
+        <div class="container">
+            <h2 class="text-center section-title" id="author-title">Хто така Ніка?</h2>
+            <div class="row align-items-center mb-5">
+                <div class="col-lg-4 text-center mb-4 mb-lg-0">
+                    <img src="./images/nika-photo.png" alt="Ніка Коробова"
+                        class="author-image">
+                </div>
+                <div class="col-lg-8">
+                    <p class="fs-5" id="author-text">Ніка Коробова — практикуючий психолог, езотерик, спеціаліст з
+                        інтеллектуальної магії та співавтор унікальної методики «НейроКлючі» (ЦНК). Вона створила
+                        простий, але потужний інструмент, який змінює життя тисяч людей</p>
+                </div>
+            </div>
+
+            <h2 class="text-center section-title mt-5" id="method-title">Що таке НейроКлючі?</h2>
+            <div class="row align-items-center">
+                <div class="col-lg-8 mb-4 mb-lg-0">
+                    <p class="fs-5" id="method-text">НейроКлючі — це унікальна методика програмування мозку, яка
+                        дозволяє свідомо впливати на інформацію та реагувати на неї, щоб досягати бажаних результатів.
+                        Це інструмент для роботи з осмисленням, який допомагає "переписати" негативні установки та
+                        створити нові, позитивні моделі поведінки.</p>
+                </div>
+                <div class="col-lg-4 text-center">
+                    <img src="./images/neuro-connections.png" alt="Нейронні зв'язки"
+                        class="method-image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What You Get Section -->
+    <section class="section-padding">
+        <div class="container">
+            <h2 class="text-center section-title" id="benefits-title">Твій перший крок до змін — всього за 77 грн</h2>
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="feature-card bg-white p-4 shadow h-100">
+                        <div class="text-primary fs-1 mb-3">
+                            <i class="fas fa-key"></i>
+                        </div>
+                        <h3 id="benefit1-title">Один персональний НейроКлюч</h3>
+                        <p id="benefit1-text">Ключ, розроблений для вирішення твого конкретного запиту: будь то фінанси,
+                            стосунки чи здоров’я</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="feature-card bg-white p-4 shadow h-100">
+                        <div class="text-primary fs-1 mb-3">
+                            <i class="fas fa-book"></i>
+                        </div>
+                        <h3 id="benefit2-title">Детальна інструкція</h3>
+                        <p id="benefit2-text">Коротка, але вичерпна інструкція, як правильно працювати з ключем, щоб
+                            отримати максимальний результат</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="feature-card bg-white p-4 shadow h-100">
+                        <div class="text-primary fs-1 mb-3">
+                            <i class="fas fa-comments"></i>
+                        </div>
+                        <h3 id="benefit3-title">Доступ до чату</h3>
+                        <p id="benefit3-text">Доступ до закритого чату, де ти зможеш задати свої питання та отримати
+                            підтримку</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why 77 UAH Section -->
+    <section class="section-padding bg-light">
+        <div class="container">
+            <h2 class="text-center section-title" id="price-title">Чому лише 77 грн?</h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-8 text-center">
+                    <p class="fs-5" id="price-text">Ми хочемо, щоб ти переконався (переконалася), що ця методика працює.
+                        Ця сума — твоя інвестиція в перший, простий, але важливий крок до свідомих змін. Це твій старт,
+                        щоб відчути силу НейроКлючів і зрозуміти, що системна робота над собою можлива і приносить
+                        результати.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section-padding">
+        <div class="container">
+            <h2 class="text-center section-title" id="testimonials-title">Що говорять ті, хто вже спробував?</h2>
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="testimonial-card bg-white p-4 shadow">
+                        <div class="d-flex align-items-center mb-3">
+                            <img src="https://placehold.co/60x60/2575fc/ffffff?text=А" alt="Автор"
+                                class="rounded-circle me-3">
+                            <div>
+                                <h5>Анна</h5>
+                                <div class="text-warning">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <p>"НейроКлюч допоміг мені знайти внутрішню силу. Тепер я керую своїм життям!"</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="testimonial-card bg-white p-4 shadow">
+                        <div class="d-flex align-items-center mb-3">
+                            <img src="https://placehold.co/60x60/6a11cb/ffffff?text=М" alt="Автор"
+                                class="rounded-circle me-3">
+                            <div>
+                                <h5>Марина</h5>
+                                <div class="text-warning">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <p>"Просто чудова методика! Вже через тиждень відчула зміни в собі."</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="testimonial-card bg-white p-4 shadow">
+                        <div class="d-flex align-items-center mb-3">
+                            <img src="https://placehold.co/60x60/ff6b6b/ffffff?text=О" alt="Автор"
+                                class="rounded-circle me-3">
+                            <div>
+                                <h5>Олег</h5>
+                                <div class="text-warning">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <p>"Дуже ефективно! Рекомендую всім, хто шукає реальні зміни."</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section class="gradient-bg text-white py-5">
+        <div class="container py-5 text-center">
+            <h2 class="display-5 fw-bold mb-3" id="final-title">Готовий до змін?</h2>
+            <p class="lead mb-4" id="final-subtitle">Твій перший НейроКлюч уже чекає. Почни свій шлях до гармонії та
+                успіху.</p>
+            <button class="btn btn-light btn-lg me-3 mb-3" id="final-cta">Отримати свій персональний НейроКлюч за 77
+                грн</button>
+            <button class="btn btn-outline-light btn-lg mb-3" id="questions-cta">
+                <i class="fas fa-question-circle me-2"></i>Натисни тут, якщо залишилися питання
+            </button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 mb-4 mb-md-0">
+                    <h4 id="contacts-title">Контакти</h4>
+                    <div class="mt-4">
+                        <a href="#" class="social-icon text-white me-2">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-icon text-white me-2">
+                            <i class="fab fa-telegram"></i>
+                        </a>
+                        <a href="#" class="social-icon text-white">
+                            <i class="fab fa-tiktok"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="d-flex flex-column gap-2">
+                        <a href="#" class="footer-link" id="privacy-link">Політика конфіденційності</a>
+                        <a href="#" class="footer-link" id="terms-link">Умови використання</a>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4 bg-secondary">
+            <div class="text-center">
+                <p class="mb-0">&copy; 2025 НейроКлючі. Всі права захищені.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Language switching functionality
+        let currentLanguage = 'uk';
+
+        const translations = {
+            uk: {
+                'hero-title': 'Зроби крок до життя своєї мрії!',
+                'hero-subtitle': 'Отримай персональний НейроКлюч, щоб розблокувати свій потенціал і запустити системні зміни',
+                'hero-cta': 'Розблокувати свій потенціал',
+                'problem-title': 'Проблема',
+                'problem-text': 'Відчуваєш, що живеш "на автоматі"? Ти багато робиш, але не бачиш реальних результатів? Можливо, ти хочеш більше грошей, гармонійних стосунків або кращого самопочуття, але не знаєш, з чого почати.',
+                'solution-title': 'Рішення',
+                'solution-text': 'Знайомство з НейроКлючами — це твій шанс. Це не магія, а нова методика, завдяки якій, працюючи зі своїм мозком, ти можеш отримати те життя, яке хочеш. І зробити перший крок можна прямо зараз.',
+                'author-title': 'Хто така Ніка?',
+                'author-text': 'Ніка Коробова — практикуючий психолог, езотерик, спеціаліст з інтеллектуальної магії та співавтор унікальної методики «НейроКлючі» (ЦНК). Вона створила простий, але потужний інструмент, який змінює життя тисяч людей',
+                'method-title': 'Що таке НейроКлючі?',
+                'method-text': 'НейроКлючі — це унікальна методика програмування мозку, яка дозволяє свідомо впливати на інформацію та реагувати на неї, щоб досягати бажаних результатів. Це інструмент для роботи з осмисленням, який допомагає "переписати" негативні установки та створити нові, позитивні моделі поведінки.',
+                'benefits-title': 'Твій перший крок до змін — всього за 77 грн',
+                'benefit1-title': 'Один персональний НейроКлюч',
+                'benefit1-text': 'Ключ, розроблений для вирішення твого конкретного запиту: будь то фінанси, стосунки чи здоров’я',
+                'benefit2-title': 'Детальна інструкція',
+                'benefit2-text': 'Коротка, але вичерпна інструкція, як правильно працювати з ключем, щоб отримати максимальний результат',
+                'benefit3-title': 'Доступ до чату',
+                'benefit3-text': 'Доступ до закритого чату, де ти зможеш задати свої питання та отримати підтримку',
+                'price-title': 'Чому лише 77 грн?',
+                'price-text': 'Ми хочемо, щоб ти переконався (переконалася), що ця методика працює. Ця сума — твоя інвестиція в перший, простий, але важливий крок до свідомих змін. Це твій старт, щоб відчути силу НейроКлючів і зрозуміти, що системна робота над собою можлива і приносить результати.',
+                'testimonials-title': 'Що говорять ті, хто вже спробував?',
+                'final-title': 'Готовий до змін?',
+                'final-subtitle': 'Твій перший НейроКлюч уже чекає. Почни свій шлях до гармонії та успіху.',
+                'final-cta': 'Отримати свій персональний НейроКлюч за 77 грн',
+                'questions-cta': 'Натисни тут, якщо залишилися питання',
+                'contacts-title': 'Контакти',
+                'privacy-link': 'Політика конфіденційності',
+                'terms-link': 'Умови використання'
+            },
+            ru: {
+                'hero-title': 'Сделай шаг к жизни своей мечты!',
+                'hero-subtitle': 'Получи персональный НейроКлюч, чтобы разблокировать свой потенциал и запустить системные изменения',
+                'hero-cta': 'Разблокировать свой потенциал',
+                'problem-title': 'Проблема',
+                'problem-text': 'Чувствуешь ли ты, что живешь "на автомате"? Ты много делаешь, но не видишь реальных результатов? Возможно, ты хочешь больше денег, гармоничных отношений или лучшего самочувствия, но не знаешь, с чего начать.',
+                'solution-title': 'Решение',
+                'solution-text': 'Знакомство с НейрОКлючами — это твой шанс. Это не магия, а новая методика, благодаря которой, работая со своим мозгом, ты можешь получить ту жизнь, которую хочешь. И сделать первый шаг к этому можно прямо сейчас.',
+                'author-title': 'Кто такая Ника?',
+                'author-text': 'Ника Коробова — практикующий психолог, эзотерик, специалист по интеллектуальной магии и соавтор уникальной методики «НейрОКлючи» (ЦНК). Она создала простой, но мощный инструмент, который меняет жизнь тысяч людей',
+                'method-title': 'Что такое НейрОКлючи?',
+                'method-text': 'НейрОКлючи — это уникальная методика программирования мозга, которая позволяет осознанно влиять на информацию и реагировать на нее, чтобы достигать желаемых результатов. Это инструмент для работы с осознанием, который помогает тебе "переписать" негативные установки и создать новые, позитивные модели поведения.',
+                'benefits-title': 'Твой первый шаг к изменениям — всего за 77 грн',
+                'benefit1-title': 'Один персональный НейрОКлюч',
+                'benefit1-text': 'Ключ, разработанный для решения твоего конкретного запроса: будь то финансы, отношения или здоровье',
+                'benefit2-title': 'Подробная инструкция',
+                'benefit2-text': 'Краткая, но исчерпывающая инструкция, как правильно работать с ключом, чтобы получить максимальный результат',
+                'benefit3-title': 'Доступ к чату',
+                'benefit3-text': 'Доступ к закрытому чату, где ты сможешь задать свои вопросы и получить поддержку',
+                'price-title': 'Почему всего 77 грн?',
+                'price-text': 'Мы хотим, чтобы ты убедился (убедилась), что эта методика работает. Эта сумма — твоя инвестиция в первый, простой, но важный шаг к осознанным изменениям. Это твой старт, чтобы почувствовать силу НейрОКлючей и понять, что системная работа над собой возможна и приносит результаты.',
+                'testimonials-title': 'Что говорят те, кто уже попробовал?',
+                'final-title': 'Готовы к переменам?',
+                'final-subtitle': 'Твой первый НейрОКлюч за 77 грн уже ждет. Начни свой путь к гармонии и успеху.',
+                'final-cta': 'Получить свой персональный НейрОКлюч за 77 грн',
+                'questions-cta': 'Нажми сюда, если остались вопросы',
+                'contacts-title': 'Контакты',
+                'privacy-link': 'Политика конфиденциальности',
+                'terms-link': 'Условия использования'
+            }
+        };
+
+        function switchLanguage() {
+            currentLanguage = currentLanguage === 'uk' ? 'ru' : 'uk';
+            updateLanguage();
+        }
+
+        function updateLanguage() {
+            Object.keys(translations[currentLanguage]).forEach(key => {
+                const element = document.getElementById(key);
+                if (element) {
+                    element.textContent = translations[currentLanguage][key];
+                }
+            });
+        }
+
+        // Initialize language
+        updateLanguage();
+    </script>
+</body>
+
+</html>
